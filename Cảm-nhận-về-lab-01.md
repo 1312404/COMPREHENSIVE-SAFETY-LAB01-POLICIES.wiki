@@ -13,3 +13,7 @@ Chưa kể, viết tay 2 policies, DAC và VPD, mà check ổn được có DAC.
 Kill me now!!!!
 
 Có khi nào các labs thay cho đồ án chính thức không ta? Chứ với thời gian eo hẹp thế này làm sao 1 tay xoay xở cả labs và đồ án đây? 
+
+Xin xí... Ta còn chưa ăn cơm nữa...
+
+Bảo bối ơi.... Nhi hạo ưa T.T 
